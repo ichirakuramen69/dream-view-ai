@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "uri": "/house-3d-viewer",
+      "name": "House 3D Viewer",
+      "description": "Interactive 3D house viewer"
+    }
+  ]
+}
